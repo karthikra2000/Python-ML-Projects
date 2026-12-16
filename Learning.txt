@@ -12,3 +12,22 @@ Recursive Chunking : splits along a hierarchy of naturak separators.
 
 Semantic Chunking : Groups sentences by meaning rather or fixed lengths.
 
+RAG (Retrieval Augmented Generation):
+
+Retrieving relevant data and generating accurate context aware response for better output.
+
+Indexing phase contains chunking the data, embedding the data into vectors and storing the data into vector database
+
+Retrieval and Generation phase contains query embedding(converting the user query into vectors) and search the user query in relevant chunks.
+Retrieving the similar vectors from relevant chunks from database(typically using cosine similarity)
+Finally send the user prompt and the retrieved vector into the LLM to generate proper response for the user
+
+The main processes involved:
+
+Data ingestion: Ingest data from different sources
+Data Transformation: Conversion of data into chunks for indexing
+Embedding : Numerical representation of words or text. These numbers capture the semantic meaning and context of text.
+Data indexing: RAG creates a index called corpus, which can be used to retrieve information faster.
+Retrieval : Retrieves the information based on user queries.
+Generation : Generates relevant output for the user query based on information retrieved using LLM.
+
