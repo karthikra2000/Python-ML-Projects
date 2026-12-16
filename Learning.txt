@@ -1,0 +1,14 @@
+Learning topics
+
+Chunking:
+
+Process of breaking large documents or dataset into smaller manageable pieces so models can search,embed and process accurately.
+
+Types of chunking:
+
+Fixed sixe chunking : splits based on characters or tokens
+
+Recursive Chunking : splits along a hierarchy of naturak separators.
+
+Semantic Chunking : Groups sentences by meaning rather or fixed lengths.
+
