@@ -31,3 +31,8 @@ Data indexing: RAG creates a index called corpus, which can be used to retrieve 
 Retrieval : Retrieves the information based on user queries.
 Generation : Generates relevant output for the user query based on information retrieved using LLM.
 
+RAG and Finetuning:
+
+RAG is simply a technique which connects LLM to the current up to date data along with pretrained data and generate response.
+
+Finetuning is addition training to the pre-trained LLM, rather than adding new facts instead it adds new weights like how to behave or respond based on the tone, decision making, and maintain safety boundaries to fit the use case.
