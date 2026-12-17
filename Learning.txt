@@ -39,3 +39,13 @@ Finetuning is addition training to the pre-trained LLM, rather than adding new f
 
 RAG is very helpful in preventing AI hallucination. Hallucination is where AI responds fake or fabricated respond without Factual reason with confident.
 RAG helps by specifically forcing the LLM to only provide factual data which is available in dataset or trained models rather than guessing and respond.
+
+Finetuning helps in solving top-k problem in RAG
+
+what is top-k retrieval
+
+top-k is the retrieval of top most chucks with relevant information about the query which then send to LLM, k is number of chunks.
+
+top-k problem is when there are multiple chunks and some important info is missed in process, so LLM might misses some importance information to process, some finetuning models will have its own knowledge about the data, so if it feels something important is missing it keep on working until suitable response is retrieved.
+
+so basically in a compound AI system multiple finetuning AI models will work together and communicate with LLM to get solid satisfying response to the user.
