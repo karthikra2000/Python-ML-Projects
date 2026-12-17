@@ -36,3 +36,6 @@ RAG and Finetuning:
 RAG is simply a technique which connects LLM to the current up to date data along with pretrained data and generate response.
 
 Finetuning is addition training to the pre-trained LLM, rather than adding new facts instead it adds new weights like how to behave or respond based on the tone, decision making, and maintain safety boundaries to fit the use case.
+
+RAG is very helpful in preventing AI hallucination. Hallucination is where AI responds fake or fabricated respond without Factual reason with confident.
+RAG helps by specifically forcing the LLM to only provide factual data which is available in dataset or trained models rather than guessing and respond.
