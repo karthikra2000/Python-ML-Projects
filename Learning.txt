@@ -49,3 +49,5 @@ top-k is the retrieval of top most chucks with relevant information about the qu
 top-k problem is when there are multiple chunks and some important info is missed in process, so LLM might misses some importance information to process, some finetuning models will have its own knowledge about the data, so if it feels something important is missing it keep on working until suitable response is retrieved.
 
 so basically in a compound AI system multiple finetuning AI models will work together and communicate with LLM to get solid satisfying response to the user.
+
+LangChain: A popular framework that connects different AI pieces together.
