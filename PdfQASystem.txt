@@ -1,0 +1,11 @@
+
+Step 1:
+
+import the document using pypdf.PdfReader and then clean the pdf page by page with regex library and get the pages and page number for further steps
+
+Step 2:
+
+Using Semanic Chunker, chuck the page content and citrate it with the respective page number and then using hugging face all-MiniLM-L6-v2 embedding model embed the test from pages into vector in a chunk
+
+Step 3:
+
