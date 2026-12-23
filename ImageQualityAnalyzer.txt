@@ -1,0 +1,21 @@
+
+
+Step 1:
+
+Import the image using pillow library
+
+Step 2:
+
+Create a pydantic.BaseModel in which the metrics should be shown in response.
+
+Step 3:
+
+Create a well good balanced prompt to analyse the image.
+
+Step 4:
+
+With the prompt and image sent to LLM for LLM to analyse the image based on given prompt
+
+Step 5:
+
+Print the response in the format we mentioned in BaseModel
