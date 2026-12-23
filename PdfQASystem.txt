@@ -9,3 +9,16 @@ Using Semanic Chunker, chuck the page content and citrate it with the respective
 
 Step 3:
 
+Asking the question and embedding the question, and then based on the question and chunks using numpy find the top-k chunks which match the high score to sent to LLM.
+
+Step 4:
+
+Create a meaningful prompt and provide the context and the question to interact with google gemini LLM, and then print thr response
+
+Step 5:
+
+create a evaluation prompt along with context, question and response and sent it to same gemini LLM with evaluation rules to check the accuracy of our response
+
+Step 6:
+
+Create a response model using pydantic.BaseModel in which the evaluation metrics we need, and print the response for feedback and model accuracy.
