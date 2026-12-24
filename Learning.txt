@@ -74,3 +74,13 @@ Epochs, bathes and Learning rate : controls how many times the model sees datase
 Overfitting & Dropouts: Prevent the models from memorizing the training images by randomly turnoff the neurons during training.
 
 Loss Funtions & optimizers : to measure prediction error and minimize that errors
+
+Transfer Learning & Fine turning : Uses other pre trained models for further training of our dataset.
+
+Image embedding: converting images into vector embedding for visual similarity search and multimodel RAG
+
+Evaluation metrics:
+
+Confusion matrix: A grid showing exactly which classes the model is confused with one another (eg: mistaking wolves for dog etc)
+
+Precision, Recall and F1 score: Measuring false positives verses false negatives when image classes are imbalanced.
