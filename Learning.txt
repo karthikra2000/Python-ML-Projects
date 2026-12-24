@@ -56,6 +56,21 @@ CNN - Convolutional Neural Network
 
 It is a Deep Learning approach which automatically extracts visual features of images such as edges, textures and shapes and categorize images into predefined classes.
 
-Image Preprocessing and Augmentation:
+Image Preprocessing and Augmentation: 
+    Texts gets tokenized and chunked but images are converted into multidimentional numeric arrays.
 
-Texts gets tokenized and chucked but images are converted into multidimentional numeric arrays.
+Normalization and Resizing: Scaling Pixels and resizing images to a uniform dimension so that the network can process them in batches.
+
+Data Augmentation: Artificially expand the dataset during training by flipping, rotating, zooming and shifting images so model generates better results.
+
+Spatial Feature Extraction: Line text embedding CNN learns visual representations layer by layer
+
+Filters/Kernal & Stride: in early layer detects low level features like edges, colors and high-level features like eyes, wheels and shapes in deeper layers.
+
+Features maps Pooling and Padding are also part of CNN core.
+
+Epochs, bathes and Learning rate : controls how many times the model sees dataset, how many images it processes at once and how much weight it adds each time.
+
+Overfitting & Dropouts: Prevent the models from memorizing the training images by randomly turnoff the neurons during training.
+
+Loss Funtions & optimizers : to measure prediction error and minimize that errors
