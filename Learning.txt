@@ -51,3 +51,11 @@ top-k problem is when there are multiple chunks and some important info is misse
 so basically in a compound AI system multiple finetuning AI models will work together and communicate with LLM to get solid satisfying response to the user.
 
 LangChain: A popular framework that connects different AI pieces together.
+
+CNN - Convolutional Neural Network
+
+It is a Deep Learning approach which automatically extracts visual features of images such as edges, textures and shapes and categorize images into predefined classes.
+
+Image Preprocessing and Augmentation:
+
+Texts gets tokenized and chucked but images are converted into multidimentional numeric arrays.
