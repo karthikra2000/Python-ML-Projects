@@ -4,4 +4,20 @@ Load the pdf using pypdf
 
 Step 2:
 
-Clean the Pdf
+Clean the Pdf and chuck the pdf.
+
+Step 3:
+
+Vector embedding the created chunks
+
+Step 4:
+
+Create a prompt to search the pdf
+
+Step 5:
+
+Identify the top-k chunks based on semantic meaning and sent to LLM.
+
+Step 6:
+
+Print the response
