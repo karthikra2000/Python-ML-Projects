@@ -1,0 +1,7 @@
+Step 1:
+
+Load the pdf using pypdf
+
+Step 2:
+
+Clean the Pdf
