@@ -21,3 +21,7 @@ Identify the top-k chunks based on semantic meaning and sent to LLM.
 Step 6:
 
 Print the response
+
+Step 7:
+
+Evaluate the response in multiple ways(check f1 score etc)
