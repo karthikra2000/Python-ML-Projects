@@ -84,3 +84,9 @@ Evaluation metrics:
 Confusion matrix: A grid showing exactly which classes the model is confused with one another (eg: mistaking wolves for dog etc)
 
 Precision, Recall and F1 score: Measuring false positives verses false negatives when image classes are imbalanced.
+
+Image Classification CNN:
+
+Tensorflow: A deep learning library (AI framework) which helps build train and run neural networks in Python
+
+Tensorflow.keras : It is a UI inside Tensorflow which helps snapping the neural links without writing complex calculus.
