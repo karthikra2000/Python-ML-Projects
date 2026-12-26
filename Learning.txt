@@ -90,3 +90,7 @@ Image Classification CNN:
 Tensorflow: A deep learning library (AI framework) which helps build train and run neural networks in Python
 
 Tensorflow.keras : It is a UI inside Tensorflow which helps snapping the neural links without writing complex calculus.
+
+so CNN basically uses trail and fail way to identify the correct analysis of the image texture, color etc layer by layer until it makes decision
+
+eg: layer 1 extracts color, edges etc then sent to layer 2 which creates shapes then send to layer 3 which forms object and sent to decision etc.
