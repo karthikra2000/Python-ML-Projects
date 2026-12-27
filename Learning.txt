@@ -67,7 +67,13 @@ Spatial Feature Extraction: Line text embedding CNN learns visual representation
 
 Filters/Kernal & Stride: in early layer detects low level features like edges, colors and high-level features like eyes, wheels and shapes in deeper layers.
 
-Features maps Pooling and Padding are also part of CNN core.
+Features maps, Pooling and Padding are also part of CNN core.
+
+Padding : Adds a additional border to the image with extra pixels.
+
+Pooling: It is a process of focusing on important parts of the image for better fast analyse based on feature map, by summarizing the region of image to shrink the data while preserving the stroggest detected features
+
+Feature maps: contains the data about image, high value contains the layer noted important features like edges, color etc.
 
 Epochs, bathes and Learning rate : controls how many times the model sees dataset, how many images it processes at once and how much weight it adds each time.
 
