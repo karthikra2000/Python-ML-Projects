@@ -71,6 +71,8 @@ Features maps, Pooling and Padding are also part of CNN core.
 
 Padding : Adds a additional border to the image with extra pixels.
 
+This additional border of pixel will take no extra data and this border helps make our image center, and in image analyze center is more focused in analyze than edges and corners, so padding is important, but too much padding will make padding intself to center and we are feeding useless boders for scanning.
+
 Pooling: It is a process of focusing on important parts of the image for better fast analyse based on feature map, by summarizing the region of image to shrink the data while preserving the stroggest detected features
 
 Feature maps: contains the data about image, high value contains the layer noted important features like edges, color etc.
