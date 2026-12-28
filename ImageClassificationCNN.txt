@@ -1,1 +1,12 @@
 
+Step 1:
+
+Load the inbuild images using tensorflow for classification.
+
+Step 2:
+
+make the image pixel from 0 to 1 as binary.
+
+Step 3:
+
+Use CNN neurons using conv2D and pooling etc to shrink analyze the images and make the edges, color etc to binary numbers for further analyze.
