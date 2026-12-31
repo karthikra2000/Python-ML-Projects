@@ -9,4 +9,16 @@ make the image pixel from 0 to 1 as binary.
 
 Step 3:
 
-Use CNN neurons using conv2D and pooling etc to shrink analyze the images and make the edges, color etc to binary numbers for further analyze.
+Train the model use conv2D, pooling etc.
+
+Step 4:
+
+Add the metrics, loss accuracy check for the model
+
+Step 5:
+
+Pass the data to the model batch wise, train each batch multiple times using epoch
+
+Step 6:
+
+Check the model with untrained test data for check prediction
