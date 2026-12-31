@@ -5,11 +5,11 @@ Load the inbuild images using tensorflow for classification.
 
 Step 2:
 
-make the image pixel from 0 to 1 as binary.
+normalize the image pixel values as decimal values from 0.0 to 1.0
 
 Step 3:
 
-Train the model use conv2D, pooling etc.
+Build the model use conv2D, pooling etc.
 
 Step 4:
 
@@ -21,4 +21,4 @@ Pass the data to the model batch wise, train each batch multiple times using epo
 
 Step 6:
 
-Check the model with untrained test data for check prediction
+Check the model with unseen test data for check prediction
