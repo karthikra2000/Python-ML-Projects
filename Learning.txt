@@ -110,3 +110,16 @@ Zero shot, few shot prompting : zero shot is ask model to classify the data with
 chain of thought prompting: instructing model to think step by step before generating output
 
 System Instruction & Role prompting: Separating persistent rule from the user input so model doesnt confuse like prompt injection.
+
+System prompt: It is a set of rule which makes the AI role, its limit and tone.
+User prompt: It is input from user question or a task to work.
+
+Temperatures:
+
+Low temperature(0.0-0.3) - The model almost always picks the highest probability next word. This makes answers repeatable and consistent good for RAG Q&A, sentiment analyse etc
+
+High Temperature(0.7-1.0+) - The model flattens the odds the picks less obvious words, good for creative and brainstorming but high hallucination possibility.
+
+Prompt sensibility: A small change in prompt like punctuation, word count will make Models answer differently.
+
+Hallucination: When model produces inaccurate false outputs, since model predicts output based on next words, if context is missed etc model starts guessing.
