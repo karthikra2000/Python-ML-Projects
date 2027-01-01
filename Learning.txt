@@ -123,3 +123,25 @@ High Temperature(0.7-1.0+) - The model flattens the odds the picks less obvious 
 Prompt sensibility: A small change in prompt like punctuation, word count will make Models answer differently.
 
 Hallucination: When model produces inaccurate false outputs, since model predicts output based on next words, if context is missed etc model starts guessing.
+
+Aspect-Based Sentiment Analysis (ABSA):
+
+aspect extraction: extracting aspects from the customer review product features, service parts or attributes (aspect is the main product features like delivery, camera, battery etc)
+
+aspect categorization: groups specific aspects into standardized business bucket (like delivery, shipping, torn box, late courier to Logistics & Shipping)
+
+Aspect level sentiment classification: assigns individual sentiment label to each aspects mentioned in review (camera is good speaker bad, camera gets positive, speaker gets negative)
+
+Opinion Term extraction: Extracts the opinion terms mentioned for given aspects (eg This UI is clumsy and confusing, UI is aspect clumsy and confusing are opinion terms.
+
+Implicit & Explicit aspects:
+
+Explicit is when aspects are mentioned explicitly in the review like above examples
+
+Implicit is when aspects are mentioned as a context without using the aspect noun (eg It arrived late, here delivery is the aspect but not explicitly mentioned)
+
+Multiple Sentiments in One Review
+
+when a single customer praises one aspect while complaining about another in the same sentence or paragraph
+
+if single review has both positive and negative review instead of averaging it into neutral ABSA preserves both signal separately.
